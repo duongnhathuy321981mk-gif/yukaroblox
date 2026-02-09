@@ -30,7 +30,7 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
       })
       
 ------ Tab
-     local Tab1o = MakeTab({Name = "Script Farm"})
+     local Tab1o = MakeTab({Name = "yukanek"})
      local Tab2o = MakeTab({Name = "yukaroblox"})
 ------- BUTTON
     
@@ -42,8 +42,11 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
   Translator = true; -- true/false
 }
 
-getgenv().Team = "Marines"
-loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/DatThg/refs/heads/main/DatThgV3Eng"))()
+local Settings = {
+JoinTeam = "Pirates"; -- Pirates/Marines
+Translator = true; -- true/false
+}
+getgenv().BETA_VERSION = true
   end
   })
 
@@ -54,20 +57,20 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/
   })
 
 AddButton(Tab3o, {
-     Name = "yukaroblox",
+     Name = "yukabloxfruit",
     Callback = function()
 	 loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()  end
   })
 
 AddButton(Tab4o, {
-     Name = "yukaroblox",
+     Name = "yukamc",
     Callback = function()
 	 repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
 loadstring(game:HttpGet("https://leaf-zeta.onrender.com/api/script"))()  end
   })
 
 AddButton(Tab5o, {
-     Name = "yukaroblox",
+     Name = "yukadepzai",
     Callback = function()
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()  end
   })
